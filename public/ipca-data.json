@@ -1,78 +1,78 @@
 {
-  "periodoReferencia": "2026-09",
-  "atualizadoEm": "2026-10-12T19:30:44.345Z",
+  "periodoReferencia": "2026-11",
+  "atualizadoEm": "2026-12-13T01:40:23.251Z",
   "categorias": [
     {
       "id": "7170",
       "nome": "Alimentação e bebidas",
-      "variacaoMensal": 0.83,
-      "variacaoAcumuladaAno": 4.37,
-      "variacaoAcumulada12m": 4.66,
-      "pesoOficial": 21.509
+      "variacaoMensal": 1.7,
+      "variacaoAcumuladaAno": 7.25,
+      "variacaoAcumulada12m": 7.54,
+      "pesoOficial": 21.7017
     },
     {
       "id": "7445",
       "nome": "Habitação",
-      "variacaoMensal": 2.31,
-      "variacaoAcumuladaAno": 4.35,
-      "variacaoAcumulada12m": 4.22,
-      "pesoOficial": 15.2611
+      "variacaoMensal": 0.31,
+      "variacaoAcumuladaAno": 4.14,
+      "variacaoAcumulada12m": 3.79,
+      "pesoOficial": 15.3857
     },
     {
       "id": "7486",
       "nome": "Artigos de residência",
-      "variacaoMensal": 0.27,
-      "variacaoAcumuladaAno": 2.81,
-      "variacaoAcumulada12m": 2.08,
-      "pesoOficial": 3.4843
+      "variacaoMensal": -0.61,
+      "variacaoAcumuladaAno": 2.63,
+      "variacaoAcumulada12m": 3.29,
+      "pesoOficial": 3.4754
     },
     {
       "id": "7558",
       "nome": "Vestuário",
-      "variacaoMensal": 0.71,
-      "variacaoAcumuladaAno": 1.85,
-      "variacaoAcumulada12m": 3.34,
-      "pesoOficial": 4.6171
+      "variacaoMensal": -0.09,
+      "variacaoAcumuladaAno": 2.15,
+      "variacaoAcumulada12m": 2.62,
+      "pesoOficial": 4.6231
     },
     {
       "id": "7625",
       "nome": "Transportes",
-      "variacaoMensal": 0.89,
-      "variacaoAcumuladaAno": 2.84,
-      "variacaoAcumulada12m": 3.94,
-      "pesoOficial": 20.1607
+      "variacaoMensal": -0.37,
+      "variacaoAcumuladaAno": 1.85,
+      "variacaoAcumulada12m": 2.6,
+      "pesoOficial": 20.0293
     },
     {
       "id": "7660",
       "nome": "Saúde e cuidados pessoais",
-      "variacaoMensal": 0.08,
-      "variacaoAcumuladaAno": 4.82,
-      "variacaoAcumulada12m": 5.75,
-      "pesoOficial": 13.8408
+      "variacaoMensal": -0.31,
+      "variacaoAcumuladaAno": 4.6,
+      "variacaoAcumulada12m": 5.14,
+      "pesoOficial": 13.7292
     },
     {
       "id": "7712",
       "nome": "Despesas pessoais",
-      "variacaoMensal": 0.26,
-      "variacaoAcumuladaAno": 4.24,
-      "variacaoAcumulada12m": 5.9,
-      "pesoOficial": 10.4075
+      "variacaoMensal": 0.63,
+      "variacaoAcumuladaAno": 5.27,
+      "variacaoAcumulada12m": 5.65,
+      "pesoOficial": 10.3714
     },
     {
       "id": "7766",
       "nome": "Educação",
-      "variacaoMensal": 0.04,
-      "variacaoAcumuladaAno": 5.8,
+      "variacaoMensal": 0,
+      "variacaoAcumuladaAno": 5.87,
       "variacaoAcumulada12m": 5.95,
-      "pesoOficial": 6.2085
+      "pesoOficial": 6.1557
     },
     {
       "id": "7786",
       "nome": "Comunicação",
-      "variacaoMensal": 0.64,
-      "variacaoAcumuladaAno": 2.77,
-      "variacaoAcumulada12m": 2.79,
-      "pesoOficial": 4.5111
+      "variacaoMensal": 0.53,
+      "variacaoAcumuladaAno": 4.06,
+      "variacaoAcumulada12m": 4.44,
+      "pesoOficial": 4.5285
     }
   ]
 }
